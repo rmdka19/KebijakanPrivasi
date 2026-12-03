@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Kebijakan Privasi - Ramdika Rovansah</title>
+    <style>
+      :root {
+        --bg: #fbfbf8;
+        --surface: #ffffff;
+        --text: #1d2b26;
+        --muted: #5b6b64;
+        --line: #dfe5e1;
+        --accent: #1f6f5c;
+        --mark: #fff4c2;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #121816;
+          --surface: #18201d;
+          --text: #e6ece9;
+          --muted: #9fb0a9;
+          --line: #2a3631;
+          --accent: #5fc3a6;
+          --mark: #4a4220;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #121816;
+        --surface: #18201d;
+        --text: #e6ece9;
+        --muted: #9fb0a9;
+        --line: #2a3631;
+        --accent: #5fc3a6;
+        --mark: #4a4220;
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+        line-height: 1.75;
+        font-size: 1.0625rem;
+      }
+      main {
+        max-width: 46rem;
+        margin: 0 auto;
+        padding: 3rem 1.25rem 4rem;
+      }
+      h1,
+      h2,
+      nav,
+      .meta {
+        font-family:
+          "Inter",
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          sans-serif;
+      }
+      h1 {
+        font-size: clamp(1.9rem, 5vw, 2.6rem);
+        line-height: 1.15;
+        margin: 0 0 0.5rem;
+        letter-spacing: -0.02em;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin: 0 0 2rem;
+      }
+      .intro {
+        border-left: 4px solid var(--accent);
+        padding: 0.25rem 0 0.25rem 1rem;
+        margin-bottom: 2rem;
+      }
+      nav {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 1rem 1.25rem;
+        margin-bottom: 2.5rem;
+        font-size: 0.95rem;
+      }
+      nav strong {
+        display: block;
+        margin-bottom: 0.4rem;
+      }
+      nav ol {
+        margin: 0;
+        padding-left: 1.2rem;
+        columns: 2;
+        column-gap: 2rem;
+      }
+      @media (max-width: 560px) {
+        nav ol {
+          columns: 1;
+        }
+      }
+      nav a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+      h2 {
+        font-size: 1.3rem;
+        margin: 2.5rem 0 0.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--line);
+      }
+      p,
+      ul {
+        margin: 0.6rem 0;
+      }
+      ul {
+        padding-left: 1.3rem;
+      }
+      li {
+        margin: 0.3rem 0;
+      }
+      .ph {
+        background: var(--mark);
+        padding: 0 0.25em;
+        border-radius: 3px;
+      }
+      a {
+        color: var(--accent);
+      }
+      a:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+      }
+      footer {
+        margin-top: 3rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.9rem;
+        font-family: "Inter", system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Kebijakan Privasi</h1>
+      <p class="meta">
+        Aplikasi:
+        <span class="ph">Ramdika Rovansah 3420230027</span> &nbsp;|&nbsp;
+        Terakhir diperbarui: <span class="ph">[3 Desember 2026]</span>
+      </p>
+
+      <div class="intro">
+        <p>
+          Privasi Anda penting bagi kami. Halaman ini menjelaskan data apa yang
+          dikumpulkan oleh aplikasi
+          <span class="ph">Ramdika Rovansah 3420230027</span>, untuk apa data itu
+          digunakan, dan pilihan yang Anda miliki. Aplikasi ini dikelola oleh
+          <span class="ph">saya sendiri Ramdika Rovansah</span>.
+        </p>
+      </div>
+
+      <nav aria-label="Daftar isi">
+        <strong>Daftar isi</strong>
+        <ol>
+          <li><a href="#data">Data yang kami kumpulkan</a></li>
+          <li><a href="#penggunaan">Penggunaan data</a></li>
+          <li><a href="#pihak-ketiga">Layanan pihak ketiga</a></li>
+          <li><a href="#anak">Anak-anak</a></li>
+          <li><a href="#kontak">Hubungi kami</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="data">1. Data yang dikumpulkan</h2>
+      <p>
+        Tidak ada data yang saya kumpulkan, aplikasi ini dibuat murni untuk
+        pengumpulan tugas mata kuliah pemrograman mobile.
+      </p>
+      <p>
+        Aplikasi ini <span class="ph">[tidak]</span> mengumpulkan data pribadi
+        sensitif.
+      </p>
+
+      <h2 id="penggunaan">2. Penggunaan data</h2>
+      <p>
+        Saya tidak menggunakan data pengguna, karena aplikasi ini dibuat hanya
+        untuk menampilkan fitur di Android Studio.
+      </p>
+
+      <h2 id="pihak-ketiga">3. Layanan pihak ketiga</h2>
+      <p>
+        Tidak ada layanan pihak ketiga karena saya membuatnya murni dengan diri
+        saya sendiri.
+      </p>
+
+      <h2 id="anak">4. Anak-anak</h2>
+      <p>
+        Aplikasi ini ditujukan untuk semua umur, karena aplikasi ini bertujuan
+        untuk ditunjukkan ke dosen mata kuliah.
+      </p>
+
+      <h2 id="kontak">5. Hubungi kami</h2>
+      <p>Jika ada pertanyaan tentang kebijakan ini, hubungi:</p>
+      <ul>
+        <li>Email: <span class="ph">ramdika33@gmail.com</span></li>
+        <li>Alamat: <span class="ph">Jakarta Timur, Indonesia</span></li>
+      </ul>
+
+      <footer>
+        &copy; <span class="ph">[2026]</span>
+        <span class="ph">Ramdika Rovansah</span>. Seluruh hak dilindungi.
+      </footer>
+    </main>
+  </body>
+</html>
